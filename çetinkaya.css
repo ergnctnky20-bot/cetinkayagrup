@@ -1,0 +1,77 @@
+/* 1. Renk Değişkenleri (Varsayılan: Açık Tema) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --border-color: #eeeeee;
+    --warning-color: #ff0000;
+}
+
+/* 2. Koyu Tema Ayarları */
+[data-theme='dark'] {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --border-color: #333333;
+}
+
+/* 3. Genel Sayfa Düzeni */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 350px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 4. Çameli Sınır Uyarısı */
+.warning {
+    color: var(--warning-color);
+    border: 2px solid var(--warning-color);
+    padding: 10px;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-bottom: 25px;
+}
+
+/* 5. Ürün Listesi */
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 1.1em;
+}
+
+/* 6. Telefon Butonu */
+.phone-btn {
+    display: block;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 1px solid var(--text-color);
+}
+
+/* 7. Tema Değiştirme Butonu (Sade) */
+#theme-toggle {
+    background: none;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    margin-top: 30px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 0.8em;
+}
